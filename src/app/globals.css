@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* ── Dark mode (default) ── */
+:root {
+  --bg:           #000000;
+  --surface:      #0a0c10;
+  --surface-b:    #141923;
+  --primary:      #99ff00;
+  --primary-dark: #1a2e00;
+  --text-main:    #ffffff;
+  --text-body:    #94a3b8;
+  --text-muted:   #64748b;
+  --card-bg:      #0a0c10;
+  --card-border:  #141923;
+  --nav-bg:       rgba(7,9,14,0.92);
+}
+
+/* ── Light mode ── */
+html.light {
+  --bg:           #f5f5f0;
+  --surface:      #ffffff;
+  --surface-b:    #e2e8d8;
+  --primary:      #5a8a00;
+  --primary-dark: #e8f5cc;
+  --text-main:    #111111;
+  --text-body:    #374151;
+  --text-muted:   #6b7280;
+  --card-bg:      #ffffff;
+  --card-border:  #d1d5c8;
+  --nav-bg:       rgba(245,245,240,0.92);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-main);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Green radial glow behind avatar */
+.radial-glow {
+  background: radial-gradient(circle at center, rgba(153,255,0,0.12) 0%, transparent 70%);
+}
+html.light .radial-glow {
+  background: radial-gradient(circle at center, rgba(90,138,0,0.10) 0%, transparent 70%);
+}
+
+/* Avatar ring glow */
+.avatar-glow {
+  box-shadow: 0 0 40px 8px rgba(153,255,0,0.1);
+}
+html.light .avatar-glow {
+  box-shadow: 0 0 30px 6px rgba(90,138,0,0.12);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--primary); opacity: 0.3; border-radius: 4px; }
