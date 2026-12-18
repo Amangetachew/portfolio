@@ -46,8 +46,8 @@ export default function Contact() {
             { icon: <Mail size={16} />,   label: 'Email',    value: email,    href: `mailto:${email}` },
             { icon: <Phone size={16} />,  label: 'Phone',    value: phone,    href: `tel:${phone}` },
             { icon: <MapPin size={16} />, label: 'Location', value: location },
-            { icon: <GitFork size={16} />,label: 'GitHub',   value: 'github.com/amanuelgetachew', href: github },
-            { icon: <Link size={16} />,   label: 'LinkedIn', value: 'linkedin.com/in/amanuel-getachew', href: linkedin },
+            { icon: <GitFork size={16} />,label: 'GitHub',   value: 'github.com/Amangetachew', href: github },
+            { icon: <Link size={16} />,   label: 'LinkedIn', value: 'linkedin.com/in/amanuel-getachew-06a075457', href: linkedin },
           ].map(({ icon, label, value, href }) => (
             <div key={label} className="flex items-center gap-4">
               <div className="w-9 h-9 rounded-lg flex items-center justify-center shrink-0 border"
@@ -117,7 +117,7 @@ export default function Contact() {
 
           {sent && (
             <div className="flex items-center gap-2 text-sm" style={{ color: 'var(--primary)' }}>
-              <CheckCircle2 size={15} /> Message sent — I&apos;ll get back to you soon!
+              <CheckCircle2 size={15} /> Message sent! I&apos;ll get back to you soon!
             </div>
           )}
 
